@@ -1,0 +1,65 @@
+{
+  "base": [
+    "active_chargers",
+    "mean_charging_power",
+    "queued_vehicles",
+    "ambient_temperature",
+    "transformer_load",
+    "cooling_efficiency",
+    "solar_contribution",
+    "peak_tariff_period"
+  ],
+  "engineered": {
+    "total_power_demand": "active_chargers * mean_charging_power (kW demanded by chargers)",
+    "net_power_demand": "total_power_demand - solar_contribution (kW drawn from transformer)",
+    "thermal_stress": "ambient_temperature * (100 - cooling_efficiency) / 100",
+    "queue_pressure": "queued_vehicles / active_chargers",
+    "loaded_thermal_stress": "transformer_load * (100 - cooling_efficiency) / 100"
+  },
+  "feature_sets": {
+    "base": [
+      "active_chargers",
+      "mean_charging_power",
+      "queued_vehicles",
+      "ambient_temperature",
+      "transformer_load",
+      "cooling_efficiency",
+      "solar_contribution",
+      "peak_tariff_period"
+    ],
+    "base_eng": [
+      "active_chargers",
+      "mean_charging_power",
+      "queued_vehicles",
+      "ambient_temperature",
+      "transformer_load",
+      "cooling_efficiency",
+      "solar_contribution",
+      "peak_tariff_period",
+      "total_power_demand",
+      "net_power_demand",
+      "thermal_stress",
+      "queue_pressure",
+      "loaded_thermal_stress"
+    ],
+    "base_power": [
+      "active_chargers",
+      "mean_charging_power",
+      "queued_vehicles",
+      "ambient_temperature",
+      "transformer_load",
+      "cooling_efficiency",
+      "solar_contribution",
+      "peak_tariff_period",
+      "total_power_demand"
+    ],
+    "eng_compact": [
+      "total_power_demand",
+      "net_power_demand",
+      "thermal_stress",
+      "queue_pressure",
+      "transformer_load",
+      "peak_tariff_period"
+    ]
+  }
+}

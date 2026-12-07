@@ -1,0 +1,23 @@
+artifact_path: file:///home/claude/ev_hub_mlops/mlartifacts/models/m-80d4997dd1e8460f9458382c41b12b7d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-80d4997dd1e8460f9458382c41b12b7d
+model_size_bytes: 1711
+model_uuid: m-80d4997dd1e8460f9458382c41b12b7d
+prompts: null
+run_id: ba0d765c6aa344ac8dc1d6eabc13a18e
+utc_time_created: '2026-12-07 08:45:56.970915'

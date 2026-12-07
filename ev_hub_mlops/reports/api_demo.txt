@@ -1,0 +1,12 @@
+$ curl /health
+{"status":"ok","model_loaded":true}
+
+$ POST /predict (valid #1: heavy load, heatwave)
+{"prediction":"Curtailment Required","prediction_code":1,"curtailment_probability":0.9845}
+
+$ POST /predict (valid #2: light load)
+{"prediction":"Normal Operation","prediction_code":0,"curtailment_probability":0.0234}
+
+$ POST /predict (INVALID: active_chargers=30, cooling_efficiency=30)
+{"detail":[{"type":"less_than_equal","loc":["body","active_chargers"],"msg":"Input should be less than or equal to 24","input":30,"ctx":{"le":24}},{"type":"greater_than_equal","loc":["body","cooling_efficiency"],"msg":"Input should be greater than or equal to 45","input":30,"ctx":{"ge":45.0}}]}
+HTTP 422

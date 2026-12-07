@@ -1,0 +1,7 @@
+{
+  "registered_name": "ev_hub_curtailment_classifier",
+  "version": 1,
+  "run_id": "30940f9fa73b43c992119a017e8fcb44",
+  "model": "logreg_base_power_tuned",
+  "selected_on": "validation macro F1"
+}

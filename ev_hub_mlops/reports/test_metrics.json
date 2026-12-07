@@ -1,0 +1,104 @@
+{
+  "V1": {
+    "final_model(logreg_base_power_tuned)": {
+      "macro_f1": 0.7867442142251302,
+      "precision_macro": 0.7983333333333333,
+      "recall_macro": 0.7832726697262224,
+      "accuracy": 0.79375,
+      "confusion_matrix": [
+        [
+          78,
+          11
+        ],
+        [
+          22,
+          49
+        ]
+      ]
+    },
+    "baseline_logreg_base": {
+      "macro_f1": 0.7986931287795771,
+      "precision_macro": 0.8145706558485464,
+      "recall_macro": 0.7945086247824023,
+      "accuracy": 0.80625,
+      "confusion_matrix": [
+        [
+          80,
+          9
+        ],
+        [
+          22,
+          49
+        ]
+      ]
+    }
+  },
+  "V2": {
+    "final_model(logreg_base_power_tuned)": {
+      "macro_f1": 0.7678916827852997,
+      "precision_macro": 0.7651515151515151,
+      "recall_macro": 0.78,
+      "accuracy": 0.775,
+      "confusion_matrix": [
+        [
+          24,
+          6
+        ],
+        [
+          12,
+          38
+        ]
+      ]
+    },
+    "baseline_logreg_base": {
+      "macro_f1": 0.7774504990999835,
+      "precision_macro": 0.7740167633784656,
+      "recall_macro": 0.7833333333333334,
+      "accuracy": 0.7875,
+      "confusion_matrix": [
+        [
+          23,
+          7
+        ],
+        [
+          10,
+          40
+        ]
+      ]
+    }
+  },
+  "Pooled": {
+    "final_model(logreg_base_power_tuned)": {
+      "macro_f1": 0.7866666666666666,
+      "precision_macro": 0.7932692307692308,
+      "recall_macro": 0.7880755608028336,
+      "accuracy": 0.7875,
+      "confusion_matrix": [
+        [
+          102,
+          17
+        ],
+        [
+          34,
+          87
+        ]
+      ]
+    },
+    "baseline_logreg_base": {
+      "macro_f1": 0.7993171207581353,
+      "precision_macro": 0.8052910052910053,
+      "recall_macro": 0.8005417042850198,
+      "accuracy": 0.8,
+      "confusion_matrix": [
+        [
+          103,
+          16
+        ],
+        [
+          32,
+          89
+        ]
+      ]
+    }
+  }
+}
